@@ -1,0 +1,23 @@
+# Dependencies & builds
+node_modules/
+dist/
+.vite/
+*.log
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Android / Capacitor build outputs
+android/app/build/
+android/.gradle/
+android/build/
+android/local.properties
+*.apk
+*.aab
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

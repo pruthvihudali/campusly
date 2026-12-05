@@ -1,0 +1,8 @@
+{
+  "appId": "com.campusly.student",
+  "appName": "Campusly Student v2",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

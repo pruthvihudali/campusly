@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Campusly Student v2</string>
+    <string name="title_activity_main">Campusly Student v2</string>
+    <string name="package_name">com.campusly.student</string>
+    <string name="custom_url_scheme">com.campusly.student</string>
+</resources>
