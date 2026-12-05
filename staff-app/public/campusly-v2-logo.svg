@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="campusly-steel-grad" x1="112" y1="88" x2="912" y2="936" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="campusly-shield-tint" x1="512" y1="210" x2="512" y2="830" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#campusly-steel-grad)" />
+  <rect x="44" y="44" width="936" height="936" rx="212" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="8" />
+  <path
+    d="M512 196L764 294V498C764 658 656 782 512 832C368 782 260 658 260 498V294L512 196Z"
+    fill="url(#campusly-shield-tint)"
+  />
+  <path
+    d="M512 196L764 294V498C764 658 656 782 512 832C368 782 260 658 260 498V294L512 196Z"
+    stroke="#FFFFFF"
+    stroke-width="56"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M392 350L512 302L632 350"
+    stroke="#BAE6FD"
+    stroke-width="32"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M388 524L476 612L648 432"
+    stroke="#FFFFFF"
+    stroke-width="68"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
